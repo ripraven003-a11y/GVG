@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { api } from '../mocks/api';
 import { Card, CardHeader, CardTitle, CardContent } from '../components/ui/card';
