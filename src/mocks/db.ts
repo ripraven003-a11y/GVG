@@ -1,4 +1,4 @@
-import type { Department, Course, Student, Faculty, Subject, Notice } from '../types';
+import type { Department, Course, Student, Faculty, Notice } from '../types';
 
 export const mockUsers = [
   { id: 'u1', email: 'admin@gvg.edu', role: 'superadmin', name: 'System Administrator' },
